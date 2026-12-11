@@ -14,7 +14,7 @@ x install argo-workflows
 
 ## Code insight
 
-Total: **1,404,038** lines of code across **2843** files in the top 5 languages.
+Total: **1,404,102** lines of code across **2843** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.16` (2026-11-25)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 17,153 · **Forks**: 3,766 · **Open issues**: 6,769 · **Contributors**: 1,063
+- **Stars**: 17,152 · **Forks**: 3,763 · **Open issues**: 6,771 · **Contributors**: 1,063
 
 ## Totals (cumulative)
 
-- **Releases**: 367 · **Merged PRs**: 7767 · **Open PRs**: 385 · **Closed issues**: 5737 · **Open issues**: 1032 · **Commits**: 7294
+- **Releases**: 367 · **Merged PRs**: 7776 · **Open PRs**: 383 · **Closed issues**: 5739 · **Open issues**: 1032 · **Commits**: 7300
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 275 | 84 | 10 | 31 | 256 |
-| last60d | 2026-10-11 | 5 | 471 | 119 | 22 | 60 | 372 |
-| 90d | 2026-09-11 | 11 | 640 | 140 | 27 | 76 | 520 |
-| last180d | 2026-06-13 | 23 | 1107 | 191 | 78 | 113 | 820 |
-| 360d | 2025-12-15 | 46 | 1856 | 254 | 155 | 167 | 1325 |
-| last720d | 2024-12-20 | 73 | 2389 | 306 | 387 | 316 | 1729 |
+| 30d | 2026-11-11 | 2 | 279 | 81 | 9 | 32 | 262 |
+| last60d | 2026-10-12 | 5 | 464 | 115 | 22 | 60 | 378 |
+| 90d | 2026-09-12 | 9 | 649 | 138 | 27 | 77 | 526 |
+| last180d | 2026-06-14 | 23 | 1115 | 189 | 78 | 114 | 826 |
+| 360d | 2025-12-16 | 46 | 1853 | 252 | 155 | 165 | 1331 |
+| last720d | 2024-12-21 | 73 | 2398 | 304 | 387 | 317 | 1735 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:51:22Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:57:14Z._
