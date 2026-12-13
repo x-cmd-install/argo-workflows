@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.16` (2026-11-25)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 17,153 · **Forks**: 3,765 · **Open issues**: 6,771 · **Contributors**: 1,063
+- **Stars**: 17,156 · **Forks**: 3,766 · **Open issues**: 6,772 · **Contributors**: 1,064
 
 ## Totals (cumulative)
 
-- **Releases**: 367 · **Merged PRs**: 7776 · **Open PRs**: 385 · **Closed issues**: 5739 · **Open issues**: 1032 · **Commits**: 7300
+- **Releases**: 367 · **Merged PRs**: 7777 · **Open PRs**: 381 · **Closed issues**: 5739 · **Open issues**: 1033 · **Commits**: 7301
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 278 | 86 | 9 | 31 | 262 |
-| last60d | 2026-10-13 | 5 | 458 | 117 | 22 | 59 | 378 |
-| 90d | 2026-09-13 | 9 | 646 | 143 | 27 | 77 | 526 |
-| last180d | 2026-06-15 | 23 | 1112 | 191 | 78 | 113 | 826 |
-| 360d | 2025-12-17 | 46 | 1847 | 257 | 155 | 165 | 1331 |
-| last720d | 2024-12-22 | 73 | 2397 | 306 | 387 | 317 | 1735 |
+| 30d | 2026-11-13 | 2 | 275 | 85 | 8 | 30 | 235 |
+| last60d | 2026-10-14 | 5 | 457 | 116 | 22 | 60 | 373 |
+| 90d | 2026-09-14 | 9 | 632 | 143 | 27 | 78 | 477 |
+| last180d | 2026-06-16 | 23 | 1113 | 190 | 77 | 114 | 819 |
+| 360d | 2025-12-18 | 46 | 1848 | 257 | 155 | 166 | 1321 |
+| last720d | 2024-12-23 | 73 | 2396 | 302 | 386 | 318 | 1732 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:23:43Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:46Z._
