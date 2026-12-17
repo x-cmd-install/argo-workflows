@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.16` (2026-11-25)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 17,161 · **Forks**: 3,776 · **Open issues**: 6,778 · **Contributors**: 1,068
+- **Stars**: 17,162 · **Forks**: 3,775 · **Open issues**: 6,778 · **Contributors**: 1,068
 
 ## Totals (cumulative)
 
-- **Releases**: 367 · **Merged PRs**: 7838 · **Open PRs**: 400 · **Closed issues**: 5746 · **Open issues**: 1032 · **Commits**: 7348
+- **Releases**: 367 · **Merged PRs**: 7859 · **Open PRs**: 390 · **Closed issues**: 5746 · **Open issues**: 1032 · **Commits**: 7351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 332 | 101 | 12 | 31 | 281 |
-| last60d | 2026-10-17 | 5 | 504 | 135 | 26 | 57 | 419 |
-| 90d | 2026-09-17 | 9 | 679 | 162 | 31 | 78 | 523 |
-| last180d | 2026-06-19 | 23 | 1165 | 210 | 81 | 115 | 865 |
-| 360d | 2025-12-21 | 46 | 1908 | 277 | 158 | 168 | 1367 |
-| last720d | 2024-12-26 | 73 | 2454 | 321 | 390 | 318 | 1777 |
+| 30d | 2026-11-17 | 2 | 344 | 90 | 12 | 31 | 0 |
+| last60d | 2026-10-18 | 5 | 525 | 125 | 26 | 57 | 0 |
+| 90d | 2026-09-18 | 9 | 679 | 153 | 31 | 77 | 0 |
+| last180d | 2026-06-20 | 23 | 1186 | 200 | 81 | 115 | 0 |
+| 360d | 2025-12-22 | 46 | 1926 | 267 | 158 | 166 | 0 |
+| last720d | 2024-12-27 | 73 | 2474 | 311 | 390 | 317 | 1780 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:46:39Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:53:46Z._
