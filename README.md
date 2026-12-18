@@ -14,12 +14,12 @@ x install argo-workflows
 
 ## Code insight
 
-Total: **1,416,105** lines of code across **2860** files in the top 5 languages.
+Total: **1,416,114** lines of code across **2860** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 1,062,684 | 1,774 | 2,877 | 1240 |
-| Go | 293,261 | 25,279 | 29,969 | 1294 |
+| Go | 293,270 | 25,281 | 29,970 | 1294 |
 | Json | 31,792 | 0 | 0 | 14 |
 | Tsx | 13,157 | 210 | 1,279 | 184 |
 | TypeScript | 5,399 | 1,170 | 830 | 128 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,162 · **Forks**: 3,775 · **Open issues**: 6,778 · **Contributors**: 1,068
+- **Stars**: 17,167 · **Forks**: 3,778 · **Open issues**: 6,779 · **Contributors**: 1,070
 
 ## Totals (cumulative)
 
-- **Releases**: 367 · **Merged PRs**: 7859 · **Open PRs**: 390 · **Closed issues**: 5746 · **Open issues**: 1032 · **Commits**: 7351
+- **Releases**: 367 · **Merged PRs**: 7878 · **Open PRs**: 392 · **Closed issues**: 5748 · **Open issues**: 1031 · **Commits**: 7357
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 344 | 90 | 12 | 31 | 0 |
-| last60d | 2026-10-18 | 5 | 525 | 125 | 26 | 57 | 0 |
-| 90d | 2026-09-18 | 9 | 679 | 153 | 31 | 77 | 0 |
-| last180d | 2026-06-20 | 23 | 1186 | 200 | 81 | 115 | 0 |
-| 360d | 2025-12-22 | 46 | 1926 | 267 | 158 | 166 | 0 |
-| last720d | 2024-12-27 | 73 | 2474 | 311 | 390 | 317 | 1780 |
+| 30d | 2026-11-18 | 2 | 350 | 91 | 14 | 30 | 290 |
+| last60d | 2026-10-19 | 5 | 543 | 126 | 28 | 55 | 428 |
+| 90d | 2026-09-19 | 7 | 693 | 156 | 33 | 75 | 532 |
+| last180d | 2026-06-21 | 23 | 1204 | 203 | 83 | 114 | 874 |
+| 360d | 2025-12-23 | 45 | 1942 | 270 | 159 | 165 | 1376 |
+| last720d | 2024-12-28 | 73 | 2493 | 313 | 391 | 316 | 1786 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:53:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:22:10Z._
