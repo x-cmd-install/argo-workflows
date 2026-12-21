@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,168 · **Forks**: 3,781 · **Open issues**: 6,779 · **Contributors**: 1,070
+- **Stars**: 17,170 · **Forks**: 3,785 · **Open issues**: 6,779 · **Contributors**: 1,070
 
 ## Totals (cumulative)
 
-- **Releases**: 369 · **Merged PRs**: 7919 · **Open PRs**: 383 · **Closed issues**: 5748 · **Open issues**: 1031 · **Commits**: 7382
+- **Releases**: 369 · **Merged PRs**: 7919 · **Open PRs**: 386 · **Closed issues**: 5748 · **Open issues**: 1031 · **Commits**: 7382
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 387 | 95 | 13 | 29 | 312 |
-| last60d | 2026-10-21 | 7 | 578 | 129 | 27 | 52 | 450 |
-| 90d | 2026-09-21 | 9 | 714 | 160 | 30 | 75 | 554 |
-| last180d | 2026-06-23 | 25 | 1243 | 209 | 83 | 114 | 896 |
-| 360d | 2025-12-25 | 47 | 1981 | 276 | 159 | 165 | 1398 |
-| last720d | 2024-12-30 | 75 | 2532 | 319 | 390 | 316 | 1811 |
+| 30d | 2026-11-21 | 4 | 387 | 97 | 13 | 29 | 261 |
+| last60d | 2026-10-22 | 7 | 568 | 130 | 26 | 51 | 431 |
+| 90d | 2026-09-22 | 9 | 706 | 163 | 30 | 75 | 525 |
+| last180d | 2026-06-24 | 25 | 1243 | 210 | 82 | 114 | 890 |
+| 360d | 2025-12-26 | 47 | 1981 | 279 | 159 | 165 | 1398 |
+| last720d | 2024-12-31 | 75 | 2532 | 321 | 389 | 316 | 1807 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:57:54Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:24:26Z._
