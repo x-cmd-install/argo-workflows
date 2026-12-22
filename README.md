@@ -14,15 +14,15 @@ x install argo-workflows
 
 ## Code insight
 
-Total: **1,443,880** lines of code across **2862** files in the top 5 languages.
+Total: **1,442,383** lines of code across **2814** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 1,089,614 | 1,787 | 2,146 | 1241 |
-| Go | 293,814 | 25,346 | 29,999 | 1295 |
-| Json | 31,946 | 0 | 0 | 14 |
-| Tsx | 13,157 | 210 | 1,279 | 184 |
-| TypeScript | 5,399 | 1,170 | 830 | 128 |
+| Yaml | 1,086,373 | 1,705 | 2,077 | 1182 |
+| Go | 295,424 | 25,459 | 30,137 | 1304 |
+| Json | 31,937 | 0 | 0 | 13 |
+| Tsx | 13,232 | 213 | 1,288 | 186 |
+| TypeScript | 5,457 | 1,185 | 838 | 129 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.1.8` (2026-12-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 17,170 · **Forks**: 3,785 · **Open issues**: 6,779 · **Contributors**: 1,070
+- **Stars**: 17,172 · **Forks**: 3,793 · **Open issues**: 6,783 · **Contributors**: 1,072
 
 ## Totals (cumulative)
 
-- **Releases**: 369 · **Merged PRs**: 7919 · **Open PRs**: 386 · **Closed issues**: 5748 · **Open issues**: 1031 · **Commits**: 7382
+- **Releases**: 369 · **Merged PRs**: 7952 · **Open PRs**: 399 · **Closed issues**: 5750 · **Open issues**: 1033 · **Commits**: 7396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 387 | 97 | 13 | 29 | 261 |
-| last60d | 2026-10-22 | 7 | 568 | 130 | 26 | 51 | 431 |
-| 90d | 2026-09-22 | 9 | 706 | 163 | 30 | 75 | 525 |
-| last180d | 2026-06-24 | 25 | 1243 | 210 | 82 | 114 | 890 |
-| 360d | 2025-12-26 | 47 | 1981 | 279 | 159 | 165 | 1398 |
-| last720d | 2024-12-31 | 75 | 2532 | 321 | 389 | 316 | 1807 |
+| 30d | 2026-11-22 | 4 | 419 | 114 | 13 | 33 | 275 |
+| last60d | 2026-10-23 | 4 | 598 | 145 | 26 | 54 | 445 |
+| 90d | 2026-09-23 | 9 | 735 | 179 | 31 | 77 | 539 |
+| last180d | 2026-06-25 | 25 | 1276 | 226 | 80 | 117 | 904 |
+| 360d | 2025-12-27 | 47 | 2014 | 293 | 160 | 168 | 1412 |
+| last720d | 2025-01-01 | 75 | 2564 | 335 | 389 | 319 | 1818 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:24:26Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:42Z._
