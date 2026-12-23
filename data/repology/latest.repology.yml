@@ -1,25 +1,3 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: argo-workflows
-  binname: argo-workflows
-  visiblename: argo-workflows
-  version: 4.1.4
-  origversion: 4.1.4-1
-  status: outdated
-  summary: Workflow Engine for Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: argo-workflows
-  binname: argo-workflows
-  visiblename: argo-workflows
-  version: 4.1.4
-  origversion: 4.1.4-1
-  status: outdated
-  summary: Workflow Engine for Kubernetes
-  licenses:
-    - Apache-2.0
 - repo: arch
   subrepo: extra
   srcname: argo-workflows
@@ -50,6 +28,28 @@
   status: outdated
   summary: CLI for argo-workflows
 - repo: manjaro_stable
+  subrepo: extra
+  srcname: argo-workflows
+  binname: argo-workflows
+  visiblename: argo-workflows
+  version: 4.1.4
+  origversion: 4.1.4-1
+  status: outdated
+  summary: Workflow Engine for Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: argo-workflows
+  binname: argo-workflows
+  visiblename: argo-workflows
+  version: 4.1.4
+  origversion: 4.1.4-1
+  status: outdated
+  summary: Workflow Engine for Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
   subrepo: extra
   srcname: argo-workflows
   binname: argo-workflows
@@ -118,3 +118,22 @@
     - alan@clucas.org
   licenses:
     - Apache-2.0
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: argo-workflows
+  binnames:
+    - argo-workflows
+    - argo-workflows-debuginfo
+    - argo-workflows-debugsource
+    - argo-workflows-bash-completion
+    - argo-workflows-fish-completion
+    - argo-workflows-zsh-completion
+  visiblename: argo-workflows
+  version: 4.1.8
+  origversion: 4.1.8-1.1
+  status: untrusted
+  summary: CLI for the Argo Workflow Engine for Kubernetes
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
