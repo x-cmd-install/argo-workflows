@@ -14,15 +14,15 @@ x install argo-workflows
 
 ## 代码洞察
 
-合计: **1,442,383** 行代码（覆盖前 5 种语言、共 **2814** 个文件）。
+合计: **1,453,941** 行代码（覆盖前 5 种语言、共 **2854** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Yaml | 1,086,373 | 1,705 | 2,077 | 1182 |
-| Go | 295,424 | 25,459 | 30,137 | 1304 |
-| Json | 31,937 | 0 | 0 | 13 |
-| Tsx | 13,232 | 213 | 1,288 | 186 |
-| TypeScript | 5,457 | 1,185 | 838 | 129 |
+| Yaml | 1,099,173 | 1,706 | 2,081 | 1213 |
+| Go | 293,882 | 25,527 | 29,964 | 1305 |
+| Json | 32,225 | 0 | 0 | 20 |
+| Tsx | 13,234 | 213 | 1,288 | 186 |
+| TypeScript | 5,478 | 1,185 | 843 | 130 |
 
 ## OpenSSF Scorecard 评分
 
@@ -48,22 +48,22 @@ x install argo-workflows
 
 ## 流行度
 
-- **Star**: 17,172 · **Fork**: 3,793 · **开放 issue**: 6,783 · **贡献者**: 1,072
+- **Star**: 17,175 · **Fork**: 3,793 · **开放 issue**: 6,785 · **贡献者**: 1,073
 
 ## 累计统计
 
-- **发布数**: 369 · **已合并 PR**: 7952 · **开放 PR**: 399 · **已关闭 issue**: 5750 · **开放 issue**: 1033 · **提交数**: 7396
+- **发布数**: 369 · **已合并 PR**: 7979 · **开放 PR**: 400 · **已关闭 issue**: 5752 · **开放 issue**: 1033 · **提交数**: 7415
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 419 | 114 | 13 | 33 | 275 |
-| last60d | 2026-10-23 | 4 | 598 | 145 | 26 | 54 | 445 |
-| 90d | 2026-09-23 | 9 | 735 | 179 | 31 | 77 | 539 |
-| last180d | 2026-06-25 | 25 | 1276 | 226 | 80 | 117 | 904 |
-| 360d | 2025-12-27 | 47 | 2014 | 293 | 160 | 168 | 1412 |
-| last720d | 2025-01-01 | 75 | 2564 | 335 | 389 | 319 | 1818 |
+| 30d | 2026-11-23 | 4 | 441 | 117 | 14 | 34 | 294 |
+| last60d | 2026-10-24 | 4 | 623 | 148 | 27 | 55 | 464 |
+| 90d | 2026-09-24 | 9 | 755 | 182 | 32 | 76 | 558 |
+| last180d | 2026-06-26 | 25 | 1302 | 228 | 81 | 118 | 923 |
+| 360d | 2025-12-28 | 47 | 2041 | 294 | 162 | 168 | 1431 |
+| last720d | 2025-01-02 | 75 | 2590 | 335 | 390 | 319 | 1837 |
 
 ## Release 资产
 
@@ -88,6 +88,16 @@ x install argo-workflows
 | [quick-start-telemetry.yaml](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/quick-start-telemetry.yaml) | 11.5 MiB | `other` |
 | [sbom.tar.gz](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/sbom.tar.gz) | 278.0 KiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/argo-workflows) 上共有 **12** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `4.1.4` | ⚠️ outdated |
+| Nix unstable | `4.1.6` | ✅ latest |
+| openSUSE Tumbleweed | `4.1.8` | untrusted |
+
 ## 改进这些数据
 
 argo-workflows 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `argo-workflows` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +107,4 @@ argo-workflows 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:22:43Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:48:22Z._
