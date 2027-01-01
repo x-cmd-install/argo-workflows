@@ -26,12 +26,11 @@ Total: **1,461,347** lines of code across **2877** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.5 / 10**
+Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -48,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,186 · **Forks**: 3,804 · **Open issues**: 6,799 · **Contributors**: 1,079
+- **Stars**: 17,188 · **Forks**: 3,806 · **Open issues**: 6,801 · **Contributors**: 1,080
 
 ## Totals (cumulative)
 
-- **Releases**: 369 · **Merged PRs**: 8013 · **Open PRs**: 437 · **Closed issues**: 5761 · **Open issues**: 1038 · **Commits**: 7439
+- **Releases**: 369 · **Merged PRs**: 8013 · **Open PRs**: 442 · **Closed issues**: 5761 · **Open issues**: 1040 · **Commits**: 7439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 345 | 137 | 10 | 38 | 242 |
-| last60d | 2026-11-01 | 4 | 588 | 179 | 27 | 56 | 437 |
-| 90d | 2026-10-02 | 9 | 751 | 215 | 34 | 83 | 565 |
-| last180d | 2026-07-04 | 25 | 1272 | 264 | 84 | 127 | 895 |
-| 360d | 2026-01-05 | 47 | 2065 | 331 | 166 | 176 | 1449 |
-| last720d | 2025-01-10 | 75 | 2619 | 372 | 392 | 319 | 1853 |
+| 30d | 2026-12-02 | 2 | 340 | 141 | 9 | 40 | 242 |
+| last60d | 2026-11-02 | 4 | 578 | 183 | 25 | 57 | 437 |
+| 90d | 2026-10-03 | 9 | 751 | 220 | 34 | 85 | 565 |
+| last180d | 2026-07-05 | 25 | 1272 | 269 | 84 | 129 | 895 |
+| 360d | 2026-01-06 | 47 | 2062 | 336 | 164 | 178 | 1449 |
+| last720d | 2025-01-11 | 75 | 2619 | 377 | 392 | 321 | 1852 |
 
 ## Release assets
 
@@ -88,6 +87,16 @@ Lowest-scoring checks:
 | [quick-start-telemetry.yaml](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/quick-start-telemetry.yaml) | 11.5 MiB | `other` |
 | [sbom.tar.gz](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/sbom.tar.gz) | 278.0 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/argo-workflows). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `4.1.4` | ⚠️ outdated |
+| Nix unstable | `4.1.6` | ✅ latest |
+| openSUSE Tumbleweed | `4.1.8` | untrusted |
+
 ## Improve this data
 
 Install metadata for argo-workflows lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `argo-workflows` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +106,4 @@ Install metadata for argo-workflows lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:24:24Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:53Z._
