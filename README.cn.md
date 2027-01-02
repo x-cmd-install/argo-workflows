@@ -47,22 +47,22 @@ x install argo-workflows
 
 ## 流行度
 
-- **Star**: 17,188 · **Fork**: 3,806 · **开放 issue**: 6,801 · **贡献者**: 1,080
+- **Star**: 17,189 · **Fork**: 3,807 · **开放 issue**: 6,804 · **贡献者**: 1,080
 
 ## 累计统计
 
-- **发布数**: 369 · **已合并 PR**: 8013 · **开放 PR**: 442 · **已关闭 issue**: 5761 · **开放 issue**: 1040 · **提交数**: 7439
+- **发布数**: 369 · **已合并 PR**: 8013 · **开放 PR**: 449 · **已关闭 issue**: 5761 · **开放 issue**: 1043 · **提交数**: 7439
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 340 | 141 | 9 | 40 | 242 |
-| last60d | 2026-11-02 | 4 | 578 | 183 | 25 | 57 | 437 |
-| 90d | 2026-10-03 | 9 | 751 | 220 | 34 | 85 | 565 |
-| last180d | 2026-07-05 | 25 | 1272 | 269 | 84 | 129 | 895 |
-| 360d | 2026-01-06 | 47 | 2062 | 336 | 164 | 178 | 1449 |
-| last720d | 2025-01-11 | 75 | 2619 | 377 | 392 | 321 | 1852 |
+| 30d | 2026-12-03 | 2 | 324 | 146 | 8 | 42 | 242 |
+| last60d | 2026-11-03 | 4 | 568 | 189 | 25 | 60 | 437 |
+| 90d | 2026-10-04 | 9 | 750 | 227 | 34 | 88 | 565 |
+| last180d | 2026-07-06 | 25 | 1265 | 276 | 81 | 132 | 895 |
+| 360d | 2026-01-07 | 47 | 2059 | 342 | 164 | 180 | 1449 |
+| last720d | 2025-01-12 | 75 | 2619 | 384 | 391 | 323 | 1852 |
 
 ## Release 资产
 
@@ -87,16 +87,6 @@ x install argo-workflows
 | [quick-start-telemetry.yaml](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/quick-start-telemetry.yaml) | 11.5 MiB | `other` |
 | [sbom.tar.gz](https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/sbom.tar.gz) | 278.0 KiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/argo-workflows) 上共有 **12** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `4.1.4` | ⚠️ outdated |
-| Nix unstable | `4.1.6` | ✅ latest |
-| openSUSE Tumbleweed | `4.1.8` | untrusted |
-
 ## 改进这些数据
 
 argo-workflows 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `argo-workflows` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +96,4 @@ argo-workflows 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:51:54Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:14:44Z._
